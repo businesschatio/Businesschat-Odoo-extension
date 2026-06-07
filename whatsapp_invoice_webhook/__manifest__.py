@@ -7,6 +7,7 @@
     'author': 'BusinessChat',
     'website': 'https://businesschat.io',
     'license': 'LGPL-3',
+    'images': ['static/description/banner.png'],
     'depends': ['account', 'sale', 'account_payment', 'stock'],
     'data': [
         'security/ir.model.access.csv',
