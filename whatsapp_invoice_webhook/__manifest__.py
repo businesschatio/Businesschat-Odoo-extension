@@ -1,6 +1,6 @@
 {
     'name': 'BusinessChat WhatsApp',
-    'version': '16.0.8.0.0',
+    'version': '15.0.8.0.0',
     'summary': 'Send Odoo invoices, orders & deliveries to WhatsApp via BusinessChat',
     'description': 'Sends invoice, sale order and delivery events to configured webhook URLs (BusinessChat) for WhatsApp messaging, with a settings page and a dynamic events table.',
     'category': 'Tools',
